@@ -10,3 +10,4 @@
 3. Выгрузить отчет
 
 ### Архитектура
+![Архитектура](https://github.com/imabu/ais_bachelor/blob/master/wiki/arch.png)
