@@ -9,5 +9,9 @@
 2. Посмотреть данные
 3. Выгрузить отчет
 
+### Пользовательский интерфейс
+Был спроектирован максимально простым
+![GUI](https://github.com/imabu/ais_bachelor/blob/master/wiki/interface.png)
+
 ### Архитектура
 ![Архитектура](https://github.com/imabu/ais_bachelor/blob/master/wiki/arch.png)
